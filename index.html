@@ -8,10 +8,10 @@
   // ghi lượt bấm; máy chủ luôn chuyển về /#tai-ve (không còn ?gt nên không lặp).
   try {
     var gt = new URLSearchParams(location.search).get('gt');
-    if (gt && /^[0-9A-Za-z]{8}$/.test(gt)) location.replace('http://57.158.84.245/gt/' + gt);
+    if (gt && /^[0-9A-Za-z]{8}$/.test(gt)) location.replace('https://api.glassboxink.io.vn:8443/gt/' + gt);
     // Claude (12/12/2026): trang xem số của link tặng glassboxink.io.vn/?xem=… (16 chữ/số, anh gửi riêng cho thầy cô)
     var xem = new URLSearchParams(location.search).get('xem');
-    if (xem && /^[0-9A-Za-z]{16}$/.test(xem)) location.replace('http://57.158.84.245/xem/' + xem);
+    if (xem && /^[0-9A-Za-z]{16}$/.test(xem)) location.replace('https://api.glassboxink.io.vn:8443/xem/' + xem);
   } catch (e) {}
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
