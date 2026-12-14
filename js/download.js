@@ -188,9 +188,9 @@
   const os0 = hashOs();
   if (os0) open(os0, { download: false, push: false });
 
-  /* ---------- Đếm ngược ưu đãi ra mắt: 15/11/2026 → 15/12/2026 ---------- */
+  /* ---------- Đếm ngược ưu đãi ra mắt: 15/11/2026 → 30/12/2026 (Claude, 14/12/2026: anh cộng thêm 15 ngày) ---------- */
   const SALE_START = Date.parse('2026-11-15T16:00:00+07:00');
-  const SALE_END = Date.parse('2026-12-15T23:59:59+07:00');
+  const SALE_END = Date.parse('2026-12-30T23:59:59+07:00');
   const sale = $('#sale');
   if (sale) {
     const cells = { d: $('[data-cd="d"]', sale), h: $('[data-cd="h"]', sale), m: $('[data-cd="m"]', sale), s: $('[data-cd="s"]', sale) };
