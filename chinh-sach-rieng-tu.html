@@ -26,6 +26,8 @@
   .policy li { margin: 6px 0; }
   .policy .note { background: var(--surface2); border-radius: 14px; padding: 14px 18px; margin-top: 18px; color: var(--muted); }
   .policy a { color: #5B3FC4; font-weight: 700; }
+  /* Claude (15/12/2026): trang phụ không có nút menu, nên trên điện thoại hiện link ngay trên thanh, không đè nội dung */
+  @media (max-width: 900px) { .nav .nav-links { position: static; transform: none; flex-direction: row; padding: 0; background: none; border: 0; } .nav .nav-links a { padding: 8px 10px; font-size: 15px; } }
   .policy code { font-size: 15px; background: var(--surface2); padding: 1px 6px; border-radius: 6px; }
 </style>
 </head>

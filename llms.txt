@@ -1,0 +1,11 @@
+# GlassBox Ink
+
+> GlassBox Ink là sổ tay viết Toán (phần mềm dạy và học Toán) trên Windows 10, 11 và macOS, có chế độ màn hình tương tác trên Windows. Viết tay mượt có lực nhấn; dựng hình không gian, hình phẳng, đồ thị hàm số, bảng biến thiên, Oxyz, thống kê, xác suất ngay trên trang; trợ lý AI và quét đề dùng khoá Gemini miễn phí. Dùng thử 7 ngày; mua mã kích hoạt qua nhóm Zalo.
+
+## Trang chính
+- [Trang chủ, tải về, bảng giá](https://glassboxink.io.vn/): tính năng, tải cho Windows và Mac, giá các gói, hỏi đáp
+- [Sổ tay viết Toán](https://glassboxink.io.vn/so-tay-viet-toan.html): GlassBox Ink khác app ghi chú thường thế nào
+- [Phần mềm vẽ hình không gian](https://glassboxink.io.vn/phan-mem-ve-hinh-khong-gian.html): hình chóp, lăng trụ, thiết diện, Oxyz
+- [Vẽ đồ thị, lập bảng biến thiên](https://glassboxink.io.vn/ve-do-thi-bang-bien-thien.html)
+- [Dạy Toán trên màn hình tương tác](https://glassboxink.io.vn/phan-mem-day-toan-man-hinh-tuong-tac.html)
+- [Chính sách quyền riêng tư](https://glassboxink.io.vn/chinh-sach-rieng-tu.html)
